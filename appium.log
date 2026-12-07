@@ -1,0 +1,242 @@
+2026-12-07 22:30:35:642 [Appium] Welcome to Appium v4.0.2
+2026-12-07 22:30:35:643 [Appium] Non-default server args:
+2026-12-07 22:30:35:643 [Appium] { address: '127.0.0.1' }
+2026-12-07 22:30:35:644 [Appium] Attempting to load driver uiautomator2...
+2026-12-07 22:30:35:884 [HTTP] Appium REST http interface listener started on http://127.0.0.1:4723
+2026-12-07 22:30:35:885 [Appium] Available drivers:
+2026-12-07 22:30:35:885 [Appium]   - uiautomator2@10.7.0 (automationName 'UiAutomator2')
+2026-12-07 22:30:35:885 [Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+2026-12-07 22:31:54:609 [HTTP] --> POST /session {"capabilities":{"firstMatch":[{}],"alwaysMatch":{"appium:automationName":"UiAutomator2","platformName":"Android","appium:deviceName":"Android Emulator","appium:app":"/home/runner/work/appium-ai-mobile-agent/appium-ai-mobile-agent/apps/ApiDemos-debug.apk","appium:appPackage":"io.appium.android.apis","appium:appActivity":".ApiDemos","appium:autoGrantPermissions":true,"appium:newCommandTimeout":300,"appium:uiautomator2ServerLaunchTimeout":120000,"appium:adbExecTimeout":120000}}}
+2026-12-07 22:31:54:613 [Appium] Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'Android'
+2026-12-07 22:31:54:613 [Appium] The 'uiautomator2' driver was installed and matched caps.
+2026-12-07 22:31:54:613 [Appium] Will require it at /home/runner/.appium/node_modules/appium-uiautomator2-driver
+2026-12-07 22:31:54:615 [AppiumDriver@395c] Appium v4.0.2 creating new AndroidUiautomator2Driver (v10.7.0) session
+2026-12-07 22:31:54:615 [AppiumDriver@395c] Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+2026-12-07 22:31:54:615 [AppiumDriver@395c] Appium's BaseDriver version is 11.0.2
+2026-12-07 22:31:54:615 [AppiumDriver@395c] AndroidUiautomator2Driver's BaseDriver version is 11.0.2
+2026-12-07 22:31:54:620 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Session created with session id: 94a11e69-b4cc-4ef9-abd7-c626ec83d66d
+2026-12-07 22:31:54:626 [94a11e69][ADB] Found 6 'build-tools' folders under '/usr/local/lib/android/sdk' (newest first):
+2026-12-07 22:31:54:626 [94a11e69][ADB]     /usr/local/lib/android/sdk/build-tools/37.0.0
+2026-12-07 22:31:54:626 [94a11e69][ADB]     /usr/local/lib/android/sdk/build-tools/36.1.0
+2026-12-07 22:31:54:626 [94a11e69][ADB]     /usr/local/lib/android/sdk/build-tools/36.0.0
+2026-12-07 22:31:54:626 [94a11e69][ADB]     /usr/local/lib/android/sdk/build-tools/35.0.1
+2026-12-07 22:31:54:626 [94a11e69][ADB]     /usr/local/lib/android/sdk/build-tools/35.0.0
+2026-12-07 22:31:54:626 [94a11e69][ADB]     /usr/local/lib/android/sdk/build-tools/34.0.0
+2026-12-07 22:31:54:627 [94a11e69][ADB] Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+2026-12-07 22:31:54:633 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Retrieving device list
+2026-12-07 22:31:54:638 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Using device: emulator-5554
+2026-12-07 22:31:54:639 [94a11e69][BaseDriver] Subscribing fe77c1df-fbf4-489f-b0df-c15c1f493bbc to topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:31:54:639 [94a11e69][BaseDriver] Subscribing fe77c1df-fbf4-489f-b0df-c15c1f493bbc to topic 'uiautomator2:sessionUdidContended'
+2026-12-07 22:31:54:639 [94a11e69][BaseDriver] Subscribing fe77c1df-fbf4-489f-b0df-c15c1f493bbc to topic 'uiautomator2:sessionUdidReleased'
+2026-12-07 22:31:54:651 [94a11e69][BaseDriver] Unsubscribing fe77c1df-fbf4-489f-b0df-c15c1f493bbc from topic 'uiautomator2:sessionUdidContended'
+2026-12-07 22:31:54:651 [94a11e69][BaseDriver] Unsubscribing fe77c1df-fbf4-489f-b0df-c15c1f493bbc from topic 'uiautomator2:sessionUdidReleased'
+2026-12-07 22:31:54:652 [94a11e69][ADB] Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+2026-12-07 22:31:54:657 [94a11e69][BaseDriver] Using local app '/home/runner/work/appium-ai-mobile-agent/appium-ai-mobile-agent/apps/ApiDemos-debug.apk'
+2026-12-07 22:31:54:682 [94a11e69][ADB] Getting device platform version
+2026-12-07 22:31:54:697 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Relaxing hidden api policy
+2026-12-07 22:31:54:987 [94a11e69][ADB] The installation of 'settings_apk-debug.apk' took 234ms
+2026-12-07 22:31:56:091 [94a11e69][ADB] Using 'apksigner.jar' from '/usr/local/lib/android/sdk/build-tools/37.0.0/lib/apksigner.jar'
+2026-12-07 22:31:56:218 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Server packages are going to be (re)installed
+2026-12-07 22:31:56:438 [94a11e69][ADB] The installation of 'appium-uiautomator2-server-debug-androidTest.apk' took 203ms
+2026-12-07 22:31:56:671 [94a11e69][ADB] The installation of 'appium-uiautomator2-server-v11.7.0.apk' took 438ms
+2026-12-07 22:31:56:773 [94a11e69][ADB] Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+2026-12-07 22:31:56:924 [94a11e69][ADB] '/home/runner/work/appium-ai-mobile-agent/appium-ai-mobile-agent/apps/ApiDemos-debug.apk' is signed with a non-default certificate
+2026-12-07 22:31:57:080 [94a11e69][ADB] The installation of 'ApiDemos-debug.apk' took 131ms
+2026-12-07 22:31:57:142 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Starting UIAutomator2 server 11.7.0
+2026-12-07 22:31:57:142 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Using UIAutomator2 server from '/home/runner/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-v11.7.0.apk' and test from '/home/runner/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-debug-androidTest.apk'
+2026-12-07 22:31:57:142 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Waiting up to 120000ms for UiAutomator2 to be online...
+2026-12-07 22:31:57:164 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] socket hang up
+2026-12-07 22:31:58:288 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Screen already unlocked, doing nothing
+2026-12-07 22:31:58:289 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Starting 'io.appium.android.apis/.ApiDemosand waiting for 'io.appium.android.apis/.ApiDemos'
+2026-12-07 22:31:59:128 [94a11e69][BaseDriver] Unsubscribing fe77c1df-fbf4-489f-b0df-c15c1f493bbc from topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:31:59:129 [94a11e69][BaseDriver] Subscribing fe77c1df-fbf4-489f-b0df-c15c1f493bbc to topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:31:59:129 [94a11e69][AppiumDriver@395c] New AndroidUiautomator2Driver session created successfully, session 94a11e69-b4cc-4ef9-abd7-c626ec83d66d added to master session list
+2026-12-07 22:31:59:132 [HTTP] <-- POST /session 200 4523 ms - 1313
+2026-12-07 22:31:59:136 [94a11e69][HTTP] --> GET /session/94a11e69-b4cc-4ef9-abd7-c626ec83d66d/source 
+2026-12-07 22:31:59:139 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Driver proxy active, passing request on via HTTP proxy
+2026-12-07 22:31:59:686 [94a11e69][HTTP] <-- GET /session/94a11e69-b4cc-4ef9-abd7-c626ec83d66d/source 200 549 ms - 14108
+2026-12-07 22:31:59:692 [94a11e69][HTTP] --> DELETE /session/94a11e69-b4cc-4ef9-abd7-c626ec83d66d 
+2026-12-07 22:31:59:692 [94a11e69][BaseDriver] Unsubscribing fe77c1df-fbf4-489f-b0df-c15c1f493bbc from topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:31:59:878 [94a11e69][38;5;-94m[AndroidUiautomator2Driver@fe77] Restoring hidden api policy to the device default configuration
+2026-12-07 22:31:59:942 [94a11e69][AppiumDriver@395c] Removing session 94a11e69-b4cc-4ef9-abd7-c626ec83d66d from our master session list
+2026-12-07 22:31:59:943 [94a11e69][HTTP] <-- DELETE /session/94a11e69-b4cc-4ef9-abd7-c626ec83d66d 200 251 ms - 14
+2026-12-07 22:31:59:946 [HTTP] --> POST /session {"capabilities":{"firstMatch":[{}],"alwaysMatch":{"appium:automationName":"UiAutomator2","platformName":"Android","appium:deviceName":"Android Emulator","appium:app":"/home/runner/work/appium-ai-mobile-agent/appium-ai-mobile-agent/apps/ApiDemos-debug.apk","appium:appPackage":"io.appium.android.apis","appium:appActivity":".ApiDemos","appium:autoGrantPermissions":true,"appium:newCommandTimeout":300,"appium:uiautomator2ServerLaunchTimeout":120000,"appium:adbExecTimeout":120000}}}
+2026-12-07 22:31:59:947 [Appium] Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'Android'
+2026-12-07 22:31:59:947 [Appium] The 'uiautomator2' driver was installed and matched caps.
+2026-12-07 22:31:59:947 [Appium] Will require it at /home/runner/.appium/node_modules/appium-uiautomator2-driver
+2026-12-07 22:31:59:948 [AppiumDriver@395c] Appium v4.0.2 creating new AndroidUiautomator2Driver (v10.7.0) session
+2026-12-07 22:31:59:949 [AppiumDriver@395c] Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+2026-12-07 22:31:59:949 [AppiumDriver@395c] Appium's BaseDriver version is 11.0.2
+2026-12-07 22:31:59:949 [AppiumDriver@395c] AndroidUiautomator2Driver's BaseDriver version is 11.0.2
+2026-12-07 22:31:59:951 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Session created with session id: 7297baa9-6259-4a24-9647-07062fc9bcf1
+2026-12-07 22:31:59:952 [7297baa9][ADB] Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+2026-12-07 22:31:59:956 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Retrieving device list
+2026-12-07 22:31:59:960 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Using device: emulator-5554
+2026-12-07 22:31:59:961 [7297baa9][BaseDriver] Subscribing e64c8eae-96ef-4809-acec-77aeed3028ab to topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:31:59:961 [7297baa9][BaseDriver] Subscribing e64c8eae-96ef-4809-acec-77aeed3028ab to topic 'uiautomator2:sessionUdidContended'
+2026-12-07 22:31:59:961 [7297baa9][BaseDriver] Subscribing e64c8eae-96ef-4809-acec-77aeed3028ab to topic 'uiautomator2:sessionUdidReleased'
+2026-12-07 22:31:59:971 [7297baa9][BaseDriver] Unsubscribing e64c8eae-96ef-4809-acec-77aeed3028ab from topic 'uiautomator2:sessionUdidContended'
+2026-12-07 22:31:59:972 [7297baa9][BaseDriver] Unsubscribing e64c8eae-96ef-4809-acec-77aeed3028ab from topic 'uiautomator2:sessionUdidReleased'
+2026-12-07 22:31:59:973 [7297baa9][ADB] Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+2026-12-07 22:31:59:977 [7297baa9][BaseDriver] Using local app '/home/runner/work/appium-ai-mobile-agent/appium-ai-mobile-agent/apps/ApiDemos-debug.apk'
+2026-12-07 22:32:00:004 [7297baa9][ADB] Getting device platform version
+2026-12-07 22:32:00:013 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Relaxing hidden api policy
+2026-12-07 22:32:00:048 [7297baa9][ADB] Using 'aapt2' from '/usr/local/lib/android/sdk/build-tools/37.0.0/aapt2'
+2026-12-07 22:32:00:458 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Server packages are not going to be (re)installed
+2026-12-07 22:32:00:505 [7297baa9][ADB] Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+2026-12-07 22:32:00:514 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Performing fast reset on 'io.appium.android.apis'
+2026-12-07 22:32:00:902 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Starting UIAutomator2 server 11.7.0
+2026-12-07 22:32:00:902 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Using UIAutomator2 server from '/home/runner/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-v11.7.0.apk' and test from '/home/runner/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-debug-androidTest.apk'
+2026-12-07 22:32:00:902 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Waiting up to 120000ms for UiAutomator2 to be online...
+2026-12-07 22:32:00:910 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] socket hang up
+2026-12-07 22:32:01:990 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Screen already unlocked, doing nothing
+2026-12-07 22:32:01:990 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Starting 'io.appium.android.apis/.ApiDemosand waiting for 'io.appium.android.apis/.ApiDemos'
+2026-12-07 22:32:02:702 [7297baa9][BaseDriver] Unsubscribing e64c8eae-96ef-4809-acec-77aeed3028ab from topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:02:703 [7297baa9][BaseDriver] Subscribing e64c8eae-96ef-4809-acec-77aeed3028ab to topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:02:703 [7297baa9][AppiumDriver@395c] New AndroidUiautomator2Driver session created successfully, session 7297baa9-6259-4a24-9647-07062fc9bcf1 added to master session list
+2026-12-07 22:32:02:704 [HTTP] <-- POST /session 200 2757 ms - 1313
+2026-12-07 22:32:02:706 [7297baa9][HTTP] --> POST /session/7297baa9-6259-4a24-9647-07062fc9bcf1/element {"using":"id","value":"io.appium.android.apis:id/views_menu"}
+2026-12-07 22:32:03:233 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Got response with status 404: {"sessionId":"76954315-20f3-42bc-bb38-1e631247665e","value":{"error":"no such element","message":"An element could not be located on the page using the given search parameters","stacktrace":"io.appium.uiautomator2.common.exceptions.ElementNotFoundException: An element could not be located on the page using the given search parameters\n\tat io.appium.uiautomator2.handler.FindElement.safeHandle(FindElement.java:63)\n\tat io.appium.uiautomator2.handler.request.SafeRequestHandler.handle(SafeRequestHandler.java:59)\n\tat io.appium.uiautomator2.server.AppiumServlet.handleRequest(AppiumServlet.java:269)\n\tat io.appium.uiautomator2.server.AppiumServlet.handleHttpRequest(AppiumServlet.java:263)\n\tat io.appium.uiautomator2.http.ServerHandler.channelRead(ServerHandler.java:77)\n\tat io.netty.channel.AbstractChannelHandlerContext.fireChannelRead(AbstractChannelHandlerContext.java:357)\n\tat io.netty.handler.codec.MessageToMessageDecoder.channelRead(MessageToMessageDecoder.java:107)\n\tat io.netty.channel.AbstractChann…
+2026-12-07 22:32:03:234 [7297baa9][HTTP] <-- POST /session/7297baa9-6259-4a24-9647-07062fc9bcf1/element 404 528 ms - 1805
+2026-12-07 22:32:03:235 [7297baa9][HTTP] --> GET /session/7297baa9-6259-4a24-9647-07062fc9bcf1/source 
+2026-12-07 22:32:03:236 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Driver proxy active, passing request on via HTTP proxy
+2026-12-07 22:32:03:263 [7297baa9][HTTP] <-- GET /session/7297baa9-6259-4a24-9647-07062fc9bcf1/source 200 27 ms - 14127
+2026-12-07 22:32:03:265 [7297baa9][HTTP] --> POST /session/7297baa9-6259-4a24-9647-07062fc9bcf1/element {"using":"accessibility id","value":"Views"}
+2026-12-07 22:32:03:281 [7297baa9][HTTP] <-- POST /session/7297baa9-6259-4a24-9647-07062fc9bcf1/element 200 16 ms - 137
+2026-12-07 22:32:03:282 [7297baa9][HTTP] --> POST /session/7297baa9-6259-4a24-9647-07062fc9bcf1/element/00000000-0000-000d-ffff-ffff00000013/click {}
+2026-12-07 22:32:04:058 [7297baa9][HTTP] <-- POST /session/7297baa9-6259-4a24-9647-07062fc9bcf1/element/00000000-0000-000d-ffff-ffff00000013/click 200 776 ms - 14
+2026-12-07 22:32:04:060 [7297baa9][HTTP] --> POST /session/7297baa9-6259-4a24-9647-07062fc9bcf1/element {"using":"accessibility id","value":"Buttons"}
+2026-12-07 22:32:04:078 [7297baa9][HTTP] <-- POST /session/7297baa9-6259-4a24-9647-07062fc9bcf1/element 200 18 ms - 137
+2026-12-07 22:32:04:079 [7297baa9][HTTP] --> DELETE /session/7297baa9-6259-4a24-9647-07062fc9bcf1 
+2026-12-07 22:32:04:080 [7297baa9][BaseDriver] Unsubscribing e64c8eae-96ef-4809-acec-77aeed3028ab from topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:04:222 [7297baa9][38;5;-37m[AndroidUiautomator2Driver@e64c] Restoring hidden api policy to the device default configuration
+2026-12-07 22:32:04:273 [7297baa9][AppiumDriver@395c] Removing session 7297baa9-6259-4a24-9647-07062fc9bcf1 from our master session list
+2026-12-07 22:32:04:274 [7297baa9][HTTP] <-- DELETE /session/7297baa9-6259-4a24-9647-07062fc9bcf1 200 194 ms - 14
+2026-12-07 22:32:04:276 [HTTP] --> POST /session {"capabilities":{"firstMatch":[{}],"alwaysMatch":{"appium:automationName":"UiAutomator2","platformName":"Android","appium:deviceName":"Android Emulator","appium:app":"/home/runner/work/appium-ai-mobile-agent/appium-ai-mobile-agent/apps/ApiDemos-debug.apk","appium:appPackage":"io.appium.android.apis","appium:appActivity":".ApiDemos","appium:autoGrantPermissions":true,"appium:newCommandTimeout":300,"appium:uiautomator2ServerLaunchTimeout":120000,"appium:adbExecTimeout":120000}}}
+2026-12-07 22:32:04:277 [Appium] Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'Android'
+2026-12-07 22:32:04:277 [Appium] The 'uiautomator2' driver was installed and matched caps.
+2026-12-07 22:32:04:277 [Appium] Will require it at /home/runner/.appium/node_modules/appium-uiautomator2-driver
+2026-12-07 22:32:04:278 [AppiumDriver@395c] Appium v4.0.2 creating new AndroidUiautomator2Driver (v10.7.0) session
+2026-12-07 22:32:04:278 [AppiumDriver@395c] Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+2026-12-07 22:32:04:278 [AppiumDriver@395c] Appium's BaseDriver version is 11.0.2
+2026-12-07 22:32:04:278 [AppiumDriver@395c] AndroidUiautomator2Driver's BaseDriver version is 11.0.2
+2026-12-07 22:32:04:280 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Session created with session id: 7de9c8c7-43cf-4a0d-b1d1-52708057c1cd
+2026-12-07 22:32:04:280 [7de9c8c7][ADB] Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+2026-12-07 22:32:04:285 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Retrieving device list
+2026-12-07 22:32:04:289 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Using device: emulator-5554
+2026-12-07 22:32:04:289 [7de9c8c7][BaseDriver] Subscribing 502358ff-a532-47eb-8ff3-04834c0386bb to topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:04:289 [7de9c8c7][BaseDriver] Subscribing 502358ff-a532-47eb-8ff3-04834c0386bb to topic 'uiautomator2:sessionUdidContended'
+2026-12-07 22:32:04:289 [7de9c8c7][BaseDriver] Subscribing 502358ff-a532-47eb-8ff3-04834c0386bb to topic 'uiautomator2:sessionUdidReleased'
+2026-12-07 22:32:04:301 [7de9c8c7][BaseDriver] Unsubscribing 502358ff-a532-47eb-8ff3-04834c0386bb from topic 'uiautomator2:sessionUdidContended'
+2026-12-07 22:32:04:301 [7de9c8c7][BaseDriver] Unsubscribing 502358ff-a532-47eb-8ff3-04834c0386bb from topic 'uiautomator2:sessionUdidReleased'
+2026-12-07 22:32:04:301 [7de9c8c7][ADB] Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+2026-12-07 22:32:04:305 [7de9c8c7][BaseDriver] Using local app '/home/runner/work/appium-ai-mobile-agent/appium-ai-mobile-agent/apps/ApiDemos-debug.apk'
+2026-12-07 22:32:04:325 [7de9c8c7][ADB] Getting device platform version
+2026-12-07 22:32:04:335 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Relaxing hidden api policy
+2026-12-07 22:32:04:363 [7de9c8c7][ADB] Using 'aapt2' from '/usr/local/lib/android/sdk/build-tools/37.0.0/aapt2'
+2026-12-07 22:32:04:449 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Server packages are not going to be (re)installed
+2026-12-07 22:32:04:498 [7de9c8c7][ADB] Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+2026-12-07 22:32:04:516 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Performing fast reset on 'io.appium.android.apis'
+2026-12-07 22:32:04:818 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Starting UIAutomator2 server 11.7.0
+2026-12-07 22:32:04:818 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Using UIAutomator2 server from '/home/runner/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-v11.7.0.apk' and test from '/home/runner/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-debug-androidTest.apk'
+2026-12-07 22:32:04:818 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Waiting up to 120000ms for UiAutomator2 to be online...
+2026-12-07 22:32:04:824 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] socket hang up
+2026-12-07 22:32:05:910 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Screen already unlocked, doing nothing
+2026-12-07 22:32:05:910 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Starting 'io.appium.android.apis/.ApiDemosand waiting for 'io.appium.android.apis/.ApiDemos'
+2026-12-07 22:32:06:624 [7de9c8c7][BaseDriver] Unsubscribing 502358ff-a532-47eb-8ff3-04834c0386bb from topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:06:624 [7de9c8c7][BaseDriver] Subscribing 502358ff-a532-47eb-8ff3-04834c0386bb to topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:06:624 [7de9c8c7][AppiumDriver@395c] New AndroidUiautomator2Driver session created successfully, session 7de9c8c7-43cf-4a0d-b1d1-52708057c1cd added to master session list
+2026-12-07 22:32:06:626 [HTTP] <-- POST /session 200 2349 ms - 1313
+2026-12-07 22:32:06:628 [7de9c8c7][HTTP] --> POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/execute/sync {"script":"mobile: queryAppState","args":[{"appId":"io.appium.android.apis","bundleId":"io.appium.android.apis"}]}
+2026-12-07 22:32:06:629 [7de9c8c7][BaseDriver] The following arguments are not known and will be ignored: bundleId
+2026-12-07 22:32:06:629 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Querying the state of 'io.appium.android.apis'
+2026-12-07 22:32:06:728 [7de9c8c7][HTTP] <-- POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/execute/sync 200 100 ms - 11
+2026-12-07 22:32:06:729 [7de9c8c7][HTTP] --> GET /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/source 
+2026-12-07 22:32:06:729 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Driver proxy active, passing request on via HTTP proxy
+2026-12-07 22:32:07:249 [7de9c8c7][HTTP] <-- GET /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/source 200 520 ms - 14127
+2026-12-07 22:32:07:251 [7de9c8c7][HTTP] --> POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/element {"using":"accessibility id","value":"Views"}
+2026-12-07 22:32:07:271 [7de9c8c7][HTTP] <-- POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/element 200 20 ms - 137
+2026-12-07 22:32:07:272 [7de9c8c7][HTTP] --> POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/element/00000000-0000-0015-ffff-ffff00000013/click {}
+2026-12-07 22:32:08:039 [7de9c8c7][HTTP] <-- POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/element/00000000-0000-0015-ffff-ffff00000013/click 200 766 ms - 14
+2026-12-07 22:32:08:040 [7de9c8c7][HTTP] --> POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/execute/sync {"script":"mobile: queryAppState","args":[{"appId":"io.appium.android.apis","bundleId":"io.appium.android.apis"}]}
+2026-12-07 22:32:08:040 [7de9c8c7][BaseDriver] The following arguments are not known and will be ignored: bundleId
+2026-12-07 22:32:08:040 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Querying the state of 'io.appium.android.apis'
+2026-12-07 22:32:08:089 [7de9c8c7][HTTP] <-- POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/execute/sync 200 49 ms - 11
+2026-12-07 22:32:08:090 [7de9c8c7][HTTP] --> GET /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/source 
+2026-12-07 22:32:08:090 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Driver proxy active, passing request on via HTTP proxy
+2026-12-07 22:32:08:114 [7de9c8c7][HTTP] <-- GET /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/source 200 24 ms - 14217
+2026-12-07 22:32:08:116 [7de9c8c7][HTTP] --> POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/element {"using":"accessibility id","value":"Buttons"}
+2026-12-07 22:32:08:129 [7de9c8c7][HTTP] <-- POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/element 200 13 ms - 137
+2026-12-07 22:32:08:130 [7de9c8c7][HTTP] --> POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/element/00000000-0000-0016-ffff-ffff0000001f/click {}
+2026-12-07 22:32:09:014 [7de9c8c7][HTTP] <-- POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/element/00000000-0000-0016-ffff-ffff0000001f/click 200 884 ms - 14
+2026-12-07 22:32:09:015 [7de9c8c7][HTTP] --> POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/execute/sync {"script":"mobile: queryAppState","args":[{"appId":"io.appium.android.apis","bundleId":"io.appium.android.apis"}]}
+2026-12-07 22:32:09:015 [7de9c8c7][BaseDriver] The following arguments are not known and will be ignored: bundleId
+2026-12-07 22:32:09:015 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Querying the state of 'io.appium.android.apis'
+2026-12-07 22:32:09:062 [7de9c8c7][HTTP] <-- POST /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/execute/sync 200 47 ms - 11
+2026-12-07 22:32:09:062 [7de9c8c7][HTTP] --> GET /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/source 
+2026-12-07 22:32:09:063 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Driver proxy active, passing request on via HTTP proxy
+2026-12-07 22:32:09:076 [7de9c8c7][HTTP] <-- GET /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd/source 200 13 ms - 8042
+2026-12-07 22:32:09:077 [7de9c8c7][HTTP] --> DELETE /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd 
+2026-12-07 22:32:09:077 [7de9c8c7][BaseDriver] Unsubscribing 502358ff-a532-47eb-8ff3-04834c0386bb from topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:09:230 [7de9c8c7][38;5;-127m[AndroidUiautomator2Driver@5023] Restoring hidden api policy to the device default configuration
+2026-12-07 22:32:09:277 [7de9c8c7][AppiumDriver@395c] Removing session 7de9c8c7-43cf-4a0d-b1d1-52708057c1cd from our master session list
+2026-12-07 22:32:09:278 [7de9c8c7][HTTP] <-- DELETE /session/7de9c8c7-43cf-4a0d-b1d1-52708057c1cd 200 201 ms - 14
+2026-12-07 22:32:09:565 [HTTP] --> POST /session {"capabilities":{"firstMatch":[{}],"alwaysMatch":{"platformName":"Android","appium:automationName":"UiAutomator2","appium:deviceName":"Android Emulator","appium:app":"/home/runner/work/appium-ai-mobile-agent/appium-ai-mobile-agent/apps/ApiDemos-debug.apk","appium:appPackage":"io.appium.android.apis","appium:appActivity":".ApiDemos","appium:autoGrantPermissions":true,"appium:newCommandTimeout":300,"appium:uiautomator2ServerLaunchTimeout":120000,"appium:adbExecTimeout":120000}}}
+2026-12-07 22:32:09:565 [Appium] Attempting to find matching driver for automationName 'UiAutomator2' and platformName 'Android'
+2026-12-07 22:32:09:565 [Appium] The 'uiautomator2' driver was installed and matched caps.
+2026-12-07 22:32:09:565 [Appium] Will require it at /home/runner/.appium/node_modules/appium-uiautomator2-driver
+2026-12-07 22:32:09:566 [AppiumDriver@395c] Appium v4.0.2 creating new AndroidUiautomator2Driver (v10.7.0) session
+2026-12-07 22:32:09:566 [AppiumDriver@395c] Checking BaseDriver versions for Appium and AndroidUiautomator2Driver
+2026-12-07 22:32:09:566 [AppiumDriver@395c] Appium's BaseDriver version is 11.0.2
+2026-12-07 22:32:09:566 [AppiumDriver@395c] AndroidUiautomator2Driver's BaseDriver version is 11.0.2
+2026-12-07 22:32:09:568 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Session created with session id: 08b2944b-d15c-45de-8a8b-039e09cdcf9a
+2026-12-07 22:32:09:569 [08b2944b][ADB] Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+2026-12-07 22:32:09:572 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Retrieving device list
+2026-12-07 22:32:09:575 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Using device: emulator-5554
+2026-12-07 22:32:09:575 [08b2944b][BaseDriver] Subscribing 0c1a69f6-4e3c-48a2-a20a-1d4ee7134c71 to topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:09:575 [08b2944b][BaseDriver] Subscribing 0c1a69f6-4e3c-48a2-a20a-1d4ee7134c71 to topic 'uiautomator2:sessionUdidContended'
+2026-12-07 22:32:09:575 [08b2944b][BaseDriver] Subscribing 0c1a69f6-4e3c-48a2-a20a-1d4ee7134c71 to topic 'uiautomator2:sessionUdidReleased'
+2026-12-07 22:32:09:587 [08b2944b][BaseDriver] Unsubscribing 0c1a69f6-4e3c-48a2-a20a-1d4ee7134c71 from topic 'uiautomator2:sessionUdidContended'
+2026-12-07 22:32:09:587 [08b2944b][BaseDriver] Unsubscribing 0c1a69f6-4e3c-48a2-a20a-1d4ee7134c71 from topic 'uiautomator2:sessionUdidReleased'
+2026-12-07 22:32:09:587 [08b2944b][ADB] Using 'adb' from '/usr/local/lib/android/sdk/platform-tools/adb'
+2026-12-07 22:32:09:590 [08b2944b][BaseDriver] Using local app '/home/runner/work/appium-ai-mobile-agent/appium-ai-mobile-agent/apps/ApiDemos-debug.apk'
+2026-12-07 22:32:09:628 [08b2944b][ADB] Getting device platform version
+2026-12-07 22:32:09:638 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Relaxing hidden api policy
+2026-12-07 22:32:09:666 [08b2944b][ADB] Using 'aapt2' from '/usr/local/lib/android/sdk/build-tools/37.0.0/aapt2'
+2026-12-07 22:32:09:737 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Server packages are not going to be (re)installed
+2026-12-07 22:32:09:772 [08b2944b][ADB] Adding packages ["io.appium.settings","io.appium.uiautomator2.server","io.appium.uiautomator2.server.test"] to Doze whitelist
+2026-12-07 22:32:09:795 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Performing fast reset on 'io.appium.android.apis'
+2026-12-07 22:32:10:104 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Starting UIAutomator2 server 11.7.0
+2026-12-07 22:32:10:104 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Using UIAutomator2 server from '/home/runner/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-v11.7.0.apk' and test from '/home/runner/.appium/node_modules/appium-uiautomator2-driver/node_modules/appium-uiautomator2-server/apks/appium-uiautomator2-server-debug-androidTest.apk'
+2026-12-07 22:32:10:104 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Waiting up to 120000ms for UiAutomator2 to be online...
+2026-12-07 22:32:10:111 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] socket hang up
+2026-12-07 22:32:11:205 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Screen already unlocked, doing nothing
+2026-12-07 22:32:11:205 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Starting 'io.appium.android.apis/.ApiDemosand waiting for 'io.appium.android.apis/.ApiDemos'
+2026-12-07 22:32:11:933 [08b2944b][BaseDriver] Unsubscribing 0c1a69f6-4e3c-48a2-a20a-1d4ee7134c71 from topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:11:934 [08b2944b][BaseDriver] Subscribing 0c1a69f6-4e3c-48a2-a20a-1d4ee7134c71 to topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:11:934 [08b2944b][AppiumDriver@395c] New AndroidUiautomator2Driver session created successfully, session 08b2944b-d15c-45de-8a8b-039e09cdcf9a added to master session list
+2026-12-07 22:32:11:935 [HTTP] <-- POST /session 200 2370 ms - 1313
+2026-12-07 22:32:11:937 [08b2944b][HTTP] --> POST /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element {"using":"accessibility id","value":"Views"}
+2026-12-07 22:32:12:543 [08b2944b][HTTP] <-- POST /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element 200 605 ms - 137
+2026-12-07 22:32:12:543 [08b2944b][HTTP] --> GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001e-ffff-ffff00000013/displayed 
+2026-12-07 22:32:12:554 [08b2944b][HTTP] <-- GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001e-ffff-ffff00000013/displayed 200 10 ms - 14
+2026-12-07 22:32:12:555 [08b2944b][HTTP] --> GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001e-ffff-ffff00000013/enabled 
+2026-12-07 22:32:12:564 [08b2944b][HTTP] <-- GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001e-ffff-ffff00000013/enabled 200 9 ms - 14
+2026-12-07 22:32:12:565 [08b2944b][HTTP] --> POST /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001e-ffff-ffff00000013/click {}
+2026-12-07 22:32:13:339 [08b2944b][HTTP] <-- POST /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001e-ffff-ffff00000013/click 200 774 ms - 14
+2026-12-07 22:32:13:340 [08b2944b][HTTP] --> POST /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element {"using":"accessibility id","value":"Buttons"}
+2026-12-07 22:32:13:356 [08b2944b][HTTP] <-- POST /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element 200 16 ms - 137
+2026-12-07 22:32:13:357 [08b2944b][HTTP] --> GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001f-ffff-ffff0000001f/displayed 
+2026-12-07 22:32:13:364 [08b2944b][HTTP] <-- GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001f-ffff-ffff0000001f/displayed 200 7 ms - 14
+2026-12-07 22:32:13:365 [08b2944b][HTTP] --> GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001f-ffff-ffff0000001f/enabled 
+2026-12-07 22:32:13:373 [08b2944b][HTTP] <-- GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001f-ffff-ffff0000001f/enabled 200 8 ms - 14
+2026-12-07 22:32:13:374 [08b2944b][HTTP] --> POST /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001f-ffff-ffff0000001f/click {}
+2026-12-07 22:32:14:261 [08b2944b][HTTP] <-- POST /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/element/00000000-0000-001f-ffff-ffff0000001f/click 200 887 ms - 14
+2026-12-07 22:32:14:262 [08b2944b][HTTP] --> GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/source 
+2026-12-07 22:32:14:262 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Driver proxy active, passing request on via HTTP proxy
+2026-12-07 22:32:14:282 [08b2944b][HTTP] <-- GET /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a/source 200 20 ms - 8042
+2026-12-07 22:32:14:283 [08b2944b][HTTP] --> DELETE /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a 
+2026-12-07 22:32:14:283 [08b2944b][BaseDriver] Unsubscribing 0c1a69f6-4e3c-48a2-a20a-1d4ee7134c71 from topic 'uiautomator2:sessionUdidClaimed'
+2026-12-07 22:32:14:424 [08b2944b][38;5;-10m[AndroidUiautomator2Driver@0c1a] Restoring hidden api policy to the device default configuration
+2026-12-07 22:32:14:473 [08b2944b][AppiumDriver@395c] Removing session 08b2944b-d15c-45de-8a8b-039e09cdcf9a from our master session list
+2026-12-07 22:32:14:473 [08b2944b][HTTP] <-- DELETE /session/08b2944b-d15c-45de-8a8b-039e09cdcf9a 200 190 ms - 14
